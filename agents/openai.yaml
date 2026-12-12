@@ -1,4 +1,4 @@
 interface:
   display_name: "论文汇报"
-  short_description: "基于原文与笔记制作中文论文汇报，沿用学院模板、方法分步讲解及版本命名"
+  short_description: "基于原文与笔记制作中文论文汇报，支持组会与精读模式、可替换模板及方法分步讲解"
   default_prompt: "使用 $paper-report，根据论文全文、我的笔记和最新PPT制作或更新论文汇报。"

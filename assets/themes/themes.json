@@ -1,0 +1,7 @@
+{
+  "default": "scpc",
+  "templates": {
+    "scpc": "scpc/四川警察学院论文汇报.potx",
+    "academic": "academic/通用学术论文汇报.potx"
+  }
+}
